@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data — local archives are large; do NOT commit
+data/moltbook_archive_raw/
+data/moltbook_archive_raw.zip
+data/*.parquet
+data/noise_audit_sample.csv
+data/reddit_convokit/*.zip
+data/reddit_convokit/.*.log
+data/tmp_inspect*/
+data/reddit_contemporary/
+
+# Validation pass — outputs of confirmatory CCA notebooks live here, not version controlled
+data/validation/
+
+# OpenClaw documentation scrape — cached locally for the H4 substrate-comparison notebook
+data/openclaw_docs/
+data/openclaw_configs/
+
+# Vendored upstream repos (kept locally for defensive backup, not version controlled here)
+vendor/
+
+# Phase 3 model artifacts — locally-trained distilBERT checkpoints are large and reproducible
+models/
+lightning_logs/
+
+# OS
+.DS_Store
+
+# Local agent instructions
+AGENTS.md
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
